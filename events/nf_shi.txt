@@ -2163,3 +2163,176 @@ country_event = {
 	}
 }
 
+country_event = {
+	id = SHI_franbos.12 #Support From The Shi (MOJ)
+	title = SHI_franbos.12.t
+	desc = SHI_franbos.12.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.12.a
+		add_manpower = 200
+	}
+}
+
+country_event = {
+	id = SHI_franbos.6 #Miller Makes Contact
+	title = SHI_franbos.6.t
+	desc = SHI_franbos.6.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.6.a
+		add_political_power = 25
+		hidden_effect = {
+			country_event = {
+				id = SHI_franbos.7
+				days = 93
+			}
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.8 #One's Past Mistakes
+	title = SHI_franbos.8.t
+	desc = SHI_franbos.8.d
+	picture = GFX_event_SHI_bos_bunker
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.8.a
+		add_war_support = 0.02
+		country_event = {
+			id = SHI_franbos.9
+			days = 30
+		}
+		custom_effect_tooltip = SHI_in_thirty_days_tt
+	}
+	option = {
+		name = SHI_franbos.8.b
+		add_stability = -0.02
+		country_event = {
+			id = SHI_franbos.10
+			days = 30
+		}
+		custom_effect_tooltip = SHI_in_thirty_days_tt
+	}
+}
+
+country_event = {
+	id = SHI_franbos.7 #On The Beach
+	title = SHI_franbos.7.t
+	desc = SHI_franbos.7.d
+	picture = GFX_event_SHI_shrimp_event
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.7.a
+		if = {
+			limit = {
+				has_idea = SHI_shared_bos_exp_1
+			}
+			swap_ideas = {
+				remove_idea = SHI_shared_bos_exp_1
+				add_idea = SHI_shared_bos_exp_2
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = SHI_shared_bos_exp_2
+			}
+			swap_ideas = {
+				remove_idea = SHI_shared_bos_exp_2
+				add_idea = SHI_shared_bos_exp_3
+			}
+		}
+		else = {
+			add_ideas = SHI_shared_bos_exp_1
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.9 #A Captured Banner
+	title = SHI_franbos.9.t
+	desc = SHI_franbos.9.d
+	picture = GFX_event_SHI_bos_bunker
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.9.a
+		add_manpower = -12
+		add_war_support = 0.03
+		army_experience = 10
+		add_equipment_to_stockpile = {
+			type = energy_equipment_2
+			amount = 100
+			producer = USA
+		}
+		add_equipment_to_stockpile = {
+			type = power_armor_equipment_1
+			amount = 50
+			producer = USA
+		}
+		NEW = {
+			country_event = SHI_franbos.11
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.10 #A Radical Proposition
+	title = SHI_franbos.10.t
+	desc = SHI_franbos.10.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.10.a
+		if = {
+			limit = {
+				has_idea = SHI_shared_bos_exp_1
+			}
+			swap_ideas = {
+				remove_idea = SHI_shared_bos_exp_1
+				add_idea = SHI_shared_bos_exp_2
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = SHI_shared_bos_exp_2
+			}
+			swap_ideas = {
+				remove_idea = SHI_shared_bos_exp_2
+				add_idea = SHI_shared_bos_exp_3
+			}
+		}
+		else = {
+			add_ideas = SHI_shared_bos_exp_1
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.11 #Murderers In Steel
+	title = SHI_franbos.11.t
+	desc = SHI_franbos.11.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.11.a
+		add_stability = -0.01
+	}
+}
+

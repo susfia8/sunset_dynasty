@@ -145,8 +145,22 @@ recruit_character = SHI_Hung_Wei_Lo
 recruit_character = SHI_emperor
 recruit_character = SHI_MAO
 recruit_character = SHI_technocratic_council
+recruit_character = SHI_lee
+recruit_character = SHI_cynthia
+recruit_character = SHI_liu
+recruit_character = SHI_lao_chou
+recruit_character = SHI_mai
+recruit_character = SHI_jing
+recruit_character = SHI_wong
+recruit_character = SHI_ken_lee
+recruit_character = SHI_A_Ron_Meyers
+recruit_character = SHI_general_zhao
+recruit_character = SHI_guard_gui
+recruit_character = SHI_guard_liang
+recruit_character = SHI_mercenary_tao
+activate_advisor = SHI_ken_lee_advisor
+
 add_ideas = {
-	shi_shi_huang_ti
 	shi_ghosts_of_the_pacific
 	SHI_the_emperor
 	shi_two_schools

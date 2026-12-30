@@ -173,7 +173,7 @@ characters = {
 		name = SHI_XU_LUQI_NAME
 		gender = female
 		portraits = {
-			army {
+			army = {
 				large = GFX_Portrait_Settler_Generic_16
 			}
 		}
@@ -236,5 +236,405 @@ characters = {
 		#	legacy_id = -1
 		#	desc = SHI_HUNG_WEI_LO_DESC
 		#}
+	}
+
+	#Added from OWB
+	shi_elder_francis = {
+		name = SHI_ELDER_FRANCIS_NAME
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_francis_krieger
+				small = GFX_idea_SHI_francis
+			}
+			army = {
+				large = GFX_Portrait_francis_krieger
+				small = GFX_idea_SHI_francis
+			}
+		}
+		country_leader = {
+			ideology = technocracy
+			id = -1
+			desc = SHI_ELDER_FRANCIS_DESC
+			traits = {
+				SHI_steel_diplomat
+			}
+			expire = "3000.01.01.01"
+			id = -1
+		}
+		corps_commander = {
+			visible = {
+			}
+			traits = {
+				bunker_kid_trait
+				pain_train_trait
+				enduring_trait
+				charismatic_trait
+			}
+			skill = 4
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SHI_lee = {
+		name = SHI_LEE_NAME
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SHI_lee
+			}
+			army = {
+				large = GFX_Portrait_SHI_lee
+			}
+		}
+		corps_commander = {
+			visible = {
+			}
+			desc = SHI_LEE_DESC
+			traits = {
+				inspirational_trait
+				finesse_trait
+				strong_trait
+				enduring_trait
+				agile_trait
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	SHI_cynthia = {
+		name = SHI_CYNTHIA_NAME
+		gender = female
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SHI_cynthia
+			}
+			army = {
+				large = GFX_Portrait_SHI_cynthia
+			}
+		}
+		corps_commander = {
+			visible = {
+			}
+			desc = SHI_CYNTHIA_DESC
+			traits = {
+				skilled_trait
+				intelligent_trait
+				charismatic_trait
+				agile_trait
+			}
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+	}
+	SHI_liu = {
+		name = SHI_LIU_NAME
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_SHI_liu
+			}
+			army = {
+				large = GFX_Portrait_SHI_liu
+			}
+		}
+		corps_commander = {
+			visible = {
+			}
+			desc = SHI_LIU_DESC
+			traits = {
+				bunker_kid_trait
+				rooted_trait
+				strong_trait
+				enduring_trait
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	SHI_lao_chou = {
+		name = SHI_LAO_CHOU_NAME
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Settler_Generic_12_small
+			}
+			army = {
+				small = GFX_Portrait_Settler_Generic_12_small
+			}
+		}
+		advisor = {
+			slot = economic_advisor
+			idea_token = SHI_lao_chou_advisor
+			ledger = army
+			allowed = {
+			}
+			available = {
+			}
+
+			traits = {
+				SHI_open_trader
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_mai = {
+		name = SHI_MAI_NAME
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_Settler_Generic_17_small
+			}
+			army = {
+				small = GFX_Portrait_Settler_Generic_17_small
+			}
+		}
+		advisor = {
+			slot = economic_advisor
+			idea_token = SHI_mai_advisor
+			ledger = army
+			allowed = {
+			}
+			available = {
+			}
+
+			traits = {
+				SHI_arms_enthusiast
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_jing = {
+		name = SHI_JING_NAME
+		portraits = {
+			civilian = {
+				small = GFX_idea_SHI_jing_tie_gahng
+			}
+			army = {
+				small = GFX_idea_SHI_jing_tie_gahng
+			}
+		}
+		advisor = {
+			slot = cultural_advisor
+			idea_token = SHI_jing_advisor
+			ledger = army
+			allowed = {
+			}
+			available = {
+			}
+			research_bonus = {
+				power_armor_tech_category = 0.1
+			}
+			traits = {
+				SHI_unpopular_chemist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_wong = {
+		name = SHI_WONG_NAME
+		portraits = {
+			civilian = {
+				small = GFX_idea_SHI_old_scientist
+			}
+			army = {
+				small = GFX_idea_SHI_old_scientist
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = SHI_wong_advisor
+			ledger = army
+			allowed = {
+			}
+			available = {
+			}
+			research_bonus = {
+				electronics = 0.05
+				air_equipment_tech_category = 0.05
+			}
+			traits = {
+				SHI_research_director
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_ken_lee = {
+		name = SHI_KEN_LEE_NAME
+		portraits = {
+			civilian = {
+				small = GFX_idea_SHI_ken_lee
+			}
+			army = {
+				small = GFX_idea_SHI_ken_lee
+			}
+		}
+		advisor = {
+			slot = cultural_advisor
+			idea_token = SHI_ken_lee_advisor
+			ledger = army
+			allowed = {
+			}
+			available = {
+			}
+			traits = {
+				SHI_voice_of_emperor
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_general_zhao = {
+		name = SHI_GEN_ZHAO_NAME
+		portraits = {
+			army = {
+				large = GFX_Portrait_Ghoul_Generic_10
+				small = GFX_idea_ghoul_generic12
+			}
+			civilian = {
+				large = GFX_Portrait_Ghoul_Generic_10
+				small = GFX_idea_ghoul_generic12
+			}
+		}
+	}
+	SHI_guard_gui = {
+		name = SHI_GUARD_GUI_NAME
+		portraits = {
+			army = {
+				large = GFX_Portrait_SHI_generic_1
+				small = GFX_idea_SHI_generic_1
+			}
+			civilian = {
+				large = GFX_Portrait_SHI_generic_1
+				small = GFX_idea_SHI_generic_1
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SHI_guard_gui_advisor
+			ledger = army
+			allowed = {
+				original_tag = SHI
+			}
+			available = {
+			}
+			traits = {
+				shi_old_guard
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+		corps_commander = {
+			visible = {
+			}
+			traits = {
+				enduring_trait
+				perceptive_trait
+				rooted_trait
+			}
+			skill = 3
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SHI_guard_liang = {
+		name = SHI_GUARD_LIANG_NAME
+		portraits = {
+			army = {
+				small = GFX_idea_SHI_generic_2
+			}
+			civilian = {
+				small = GFX_idea_SHI_generic_2
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SHI_guard_liang_advisor
+			ledger = army
+			allowed = {
+				original_tag = SHI
+			}
+			available = {
+			}
+			traits = {
+				shi_last_communist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_mercenary_tao = {
+		name = SHI_MERC_TAO_NAME
+		portraits = {
+			army = {
+				small = GFX_Portrait_Settler_Generic_35_small
+			}
+			civilian = {
+				small = GFX_Portrait_Settler_Generic_35_small
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SHI_mercenary_tao_advisor
+			ledger = army
+			allowed = {
+				original_tag = SHI
+			}
+			available = {
+			}
+			traits = {
+				shi_vicious_killer
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 10
+			}
+		}
+	}
+	SHI_A_Ron_Meyers ={
+		name = SHI_A_RON_MEYERS_NAME
+		portraits = {
+			navy = {
+				large = GFX_Portrait_generic_canadian_5
+			}
+			army = {
+				large = GFX_Portrait_generic_canadian_5
+			}
+		}
+		navy_leader = {
+			traits = { blockade_runner battleship_adherent }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 5
+			coordination_skill = 3
+			legacy_id = -1
+		}
 	}
 }

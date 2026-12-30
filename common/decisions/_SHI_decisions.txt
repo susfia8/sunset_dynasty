@@ -272,3 +272,577 @@ SHI_bos_smuggling_category = {
 		}
 	}
 }
+
+# Brotherhood decisions (from OWB)
+SHI_bos_decisions_category = {
+	SHI_outreach_moj = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		days_remove = 15
+		cost = 50
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_manpower > 199
+			}
+		}
+		available = {
+			OR = {
+				MOJ = {
+					exists = no
+				}
+				has_manpower > 199
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_bos_bridges
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					MOJ = {
+						exists = yes
+					}
+				}
+				if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_1
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_1
+						add_idea = SHI_shared_bos_exp_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_2
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_2
+						add_idea = SHI_shared_bos_exp_3
+					}
+				}
+				else = {
+					add_ideas = SHI_shared_bos_exp_1
+				}
+				add_manpower = -200
+				MOJ = {
+					country_event = SHI_franbos.12
+				}
+			}
+			else = {
+				custom_effect_tooltip = SHI_moj_dead_tt
+				if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_1
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_1
+						add_idea = SHI_shared_bos_exp_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_2
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_2
+						add_idea = SHI_shared_bos_exp_3
+					}
+				}
+				else = {
+					add_ideas = SHI_shared_bos_exp_1
+				}
+			}
+		}
+	}
+	SHI_outreach_grd = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		days_remove = 15
+		cost = 50
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_manpower > 199
+			}
+		}
+		available = {
+		}
+		visible = {
+			has_completed_focus = shi_steel_bos_bridges
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					GRD = {
+						exists = yes
+					}
+				}
+				country_event = SHI_franbos.6
+			}
+			else = {
+				custom_effect_tooltip = SHI_grd_dead_tt
+				hidden_effect = {
+					load_oob = SHI_brothers_grimm
+				}
+				if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_1
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_1
+						add_idea = SHI_shared_bos_exp_2
+					}
+				}
+				else_if = {
+					limit = {
+						has_idea = SHI_shared_bos_exp_2
+					}
+					swap_ideas = {
+						remove_idea = SHI_shared_bos_exp_2
+						add_idea = SHI_shared_bos_exp_3
+					}
+				}
+				else = {
+					add_ideas = SHI_shared_bos_exp_1
+				}
+			}
+		}
+	}
+	SHI_outreach_iso = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		days_remove = 15
+		cost = 50
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_manpower > 199
+			}
+		}
+		available = {
+		}
+		visible = {
+			has_completed_focus = shi_steel_bos_bridges
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			country_event = SHI_franbos.8
+		}
+	}
+	SHI_send_pa_bos = {
+		#fire_only_once = yes
+		icon = GFX_decision_t51
+		days_remove = 60
+		days_re_enable = 120
+		cost = 25
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_equipment = {
+					power_armor_equipment_tbh  > 199
+				}
+			}
+		}
+		available = {
+			has_equipment = {
+				power_armor_equipment_tbh > 199
+			}
+		}
+		visible = {
+			BOS = { exists = yes }
+			has_completed_focus = shi_steel_support_lost_hills
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = power_armor_equipment_tbh
+				amount = 200
+				target = BOS
+			}
+		}
+	}
+	SHI_send_xian_fighters_bos = {
+		#fire_only_once = yes
+		icon = GFX_decision_biplane
+		days_remove = 60
+		days_re_enable = 120
+		cost = 25
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_equipment = {
+					high_fighter_equipment  > 39
+				}
+			}
+		}
+		available = {
+			has_equipment = {
+				high_fighter_equipment > 39
+			}
+		}
+		visible = {
+			BOS = { exists = yes }
+			has_completed_focus = shi_steel_support_lost_hills
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = high_fighter_equipment
+				amount = 40
+				target = BOS
+			}
+		}
+	}
+	SHI_send_xian_cas_bos = {
+		#fire_only_once = yes
+		icon = GFX_decision_biplane
+		days_remove = 60
+		days_re_enable = 120
+		cost = 25
+		ai_will_do = {
+			base = 12
+			modifier = {
+				factor = 55
+				has_equipment = {
+					high_cas_equipment  > 39
+				}
+			}
+		}
+		available = {
+			has_equipment = {
+				high_cas_equipment > 39
+			}
+		}
+		visible = {
+			BOS = { exists = yes }
+			has_completed_focus = shi_steel_support_lost_hills
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = high_cas_equipment
+				amount = 40
+				target = BOS
+			}
+		}
+	}
+	SHI_invite_grd = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			GRD = {
+				has_war = no
+				is_puppet = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			GRD = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			GRD = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_moj = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			MOJ = {
+				has_war = no
+				is_puppet = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			MOJ = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			MOJ = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_tca = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			TCA = {
+				has_war = no
+				is_puppet = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			TCA = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			TCA = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_wbh = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			WBH = {
+				has_war = no
+				is_puppet = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			WBH = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			WBH = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_mxc = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			MXC = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			MXC = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			MXC = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_ach = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			ACH = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			ACH = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			ACH = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_mnc = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			MNC = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			MNC = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			MNC = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_bls = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			BLS = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			BLS = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			BLS = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_bap = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			BAP = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			BAP = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			BAP = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_bgf = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			BGF = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			BGF = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			BGF = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+	SHI_invite_bmw = {
+		fire_only_once = yes
+		icon = GFX_decision_t51
+		cost = 25
+		ai_will_do = {
+			base = 12
+		}
+		available = {
+			BMW = {
+				has_war = no
+				is_puppet = no
+				is_in_faction = no
+			}
+		}
+		visible = {
+			has_completed_focus = shi_steel_become_bos
+			BMW = {
+				exists = yes
+			}
+		}
+		complete_effect = {
+		}
+		remove_effect = {
+			BMW = {
+				invite_to_western_brotherhood_of_steel = yes
+			}
+		}
+	}
+}

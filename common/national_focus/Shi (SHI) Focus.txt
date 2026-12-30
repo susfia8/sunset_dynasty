@@ -887,6 +887,7 @@ focus_tree = {
 		y = 3
 		allow_branch = {
 			NCR = { exists = yes }
+			has_country_flag = lo_pan_rule
 			NOT = {
 				OR = {
 					has_global_flag = ncr_civil_war_flag
@@ -901,6 +902,7 @@ focus_tree = {
 		bypass = {
 		}
 		available = {
+			has_country_flag = lo_pan_rule
 		}
 		relative_position_id = shi_crane_democracy
 		completion_reward = {
@@ -2375,6 +2377,9 @@ focus_tree = {
 		relative_position_id = SHI_the_dragon_of_the_west_coast
 		x = 0
 		y = 2
+		allow_branch = {
+			has_country_flag = akigahai_rule
+		}
 			completion_reward = {
 
 		}
@@ -2599,19 +2604,6 @@ focus_tree = {
 		y = 2
 		prerequisite = {focus = SHI_aki_infiltrate_their_ranks
 						focus = SHI_aki_let_a_hundred_flowers_bloom}
-			completion_reward = {
-
-		}
-	}
-
-	focus = {
-			id = SHI_aki_china_has_grown_larger
-			icon = GFX_goal_
-			cost = 20
-		relative_position_id = SHI_aki_its_purple_vs_red
-		x = 0
-		y = 1
-		prerequisite = {focus = SHI_aki_its_purple_vs_red}
 			completion_reward = {
 
 		}

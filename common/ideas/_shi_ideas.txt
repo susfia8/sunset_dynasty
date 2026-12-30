@@ -937,6 +937,48 @@ ideas = {
                 army_morale_factor = 0.03
             }
         }
+        SHI_shared_bos_exp_1 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = paladin_council
+            removal_cost = -1
+            modifier = {
+                experience_gain_army = 0.03
+                army_org_factor = 0.01
+            }
+        }
+        SHI_shared_bos_exp_2 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = paladin_council
+            removal_cost = -1
+            modifier = {
+                experience_gain_army = 0.06
+                army_org_factor = 0.02
+            }
+        }
+        SHI_shared_bos_exp_3 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = paladin_council
+            removal_cost = -1
+            modifier = {
+                experience_gain_army = 0.1
+                army_org_factor = 0.03
+            }
+        }
     }
 }
 # vim: set ft=pdx ts=2 sw=2 tw=79 :
