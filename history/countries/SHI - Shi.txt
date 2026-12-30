@@ -113,7 +113,6 @@ set_war_support = 0.3
 set_convoys = 25
 set_research_slots = 5
 set_country_flag = is_settler_nation
-set_country_flag = has_unique_manpower_law
 set_country_flag = is_chinese_nation
 #Most flexible doctrine flags, even when they get power armor it doesn't need to be their focus all the time
 set_country_flag = grand_doctrine_ai

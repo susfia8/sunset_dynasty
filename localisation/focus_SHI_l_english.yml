@@ -1,6 +1,47 @@
 ﻿l_english:
 
 #####################################################
+################### Starting Branch #################
+#####################################################
+
+shi_origin: "The Journey to the East"
+shi_origin_desc: "Shih-Huang-Ti was the first Emperor of China, and the sacred vessel that carried us through the East. But the Great War was not kind—the winds and waves relentless in the air that brewed nothing but chaos—and then when we hit shore all was quiet. The Emperor would rise from the wreckage."
+shi_chosen_one: "Outlaws of the Desert Margin"
+shi_chosen_one_desc: "In the wake of unruly bandits from the sea, of enemies and strife, a tribal from Arroyo once graced our lands. His legacy is sustained by inspiring stories, limericks and songs. Would you care to listen?"
+shi_dream_of_the_bear_chamber: "Dream of the Bear's Chamber"
+shi_dream_of_the_bear_chamber_desc: "Since the Chosen One's departure, one of our greatest challenges is what to do with the NCR. The Bear is on our doorstep, a mighty trading partner and friend. But their expansion into Navarro and Redding means we are an island in the sea. If we are to survive, what shall we do?"
+shi_fuel_seaweed: "The Sea's Bounty"
+shi_fuel_seaweed_desc: "Decades ago our ancestors gandered at the shores of San Francisco and wondered: “How do we move forward from here?” The answer was simple. Nature is here to give, and for years we’ve cultivated the technique of turning seaweed and fruits into fuel. Let us continue to hone this technique!"
+SHI_ncr_banking: "Loans to the NCR"
+SHI_ncr_banking_desc: "Our accrued political and financial stability has been noticed by the citizens of the NCR. Some gaze at us with surprise, others with envy. Tradition is sacred, but it has been shackling to keep to ourselves. Should the Bear reach out to us, it would be in our benefit to accept any extended hands."
+shi_schools_debate: "The War's Unrest"
+shi_schools_debate_desc: "Tensions have begun to boil in the streets of San Francisco between the supporters of the Dragon and those of Lo Pan. Debates about the direction of our future vary in opinion, and when words fail to strike, many turn to their fists. In their palms their counterarguments, in their knuckles their thesis. Who will triumph?"
+SHI_brotherhood_bunker: "Expand the Brotherhod Delegation"
+SHI_brotherhood_bunker_desc: "Despite the Brotherhood’s hostility to the NCR, we’ve tolerated them and their outposts around San Francisco. Balance moves us forward, and we can do much more than act as the back channel for talks between these two factions. Shall we weave our fates closer?"
+shi_lessons_war: "Home From the War"
+shi_lessons_war_desc: "The Navarro Conflict has left our bones weary. Seeds of doubt have been planted, and slowly some have begun to bloom. Who was in the right? Who should we follow now? Outsiders? Honour? Emperor? We must evaluate what lies ahead!"
+shi_thinking_of_future: "Thinking of the Future"
+shi_thinking_of_future_desc: "While we’ve honed our strength, our research plans have been left neglected for too long; we’ve forgotten about the future. Much debate surrounds how we move forward. Let us gather all these voices into consideration."
+shi_navarro_farms: "Navarro's Farms"
+shi_navarro_farms_desc: "While the new direction of the Shi has been inclined to break tradition, old cultivation techniques have remained. Many have experimented with these ancient techniques and new ones, advocating for a hybrid technique—a unification of different cultures from observing our neighbours."
+shi_legalist_debate: "Legalist Debate"
+shi_legalist_debate_desc: "Legalism, legalism... ah, yes, legalism. May morals bind us and guide us to the path of all things good. Or is that a problem? Does the new world render these values obsolete? Though many would prefer to sow justice with their fists, words could hold merit beyond strikes and fires."
+shi_resolve_power_struggle: "Big Trouble in Little California"
+shi_resolve_power_struggle_desc: "The NCR are arrogant at best, an annoyance at worst. While we’ve kept peace with the NCR for some time, we’ve accrued enough power to change the way we interact with our neighbours. Debate surrounds the idea; shall we approach with an open palm or a closed fist?"
+shi_ncr_golden_circle_trade: "The Golden Circle"
+shi_ncr_golden_circle_trade_desc: "Our first contacts with the NCR have bore fruit. They’ve struck a trade proposition; The Golden Circle. Fortune favours the bold, and though many hold doubts in binding ourselves further with the NCR, it stands that to make honey, a bee needs a budding flower."
+shi_fund_engineering: "Engineers Of Our Time"
+shi_fund_engineering_desc: "“I must say, seeing these two factions work together through our mediation is interesting. I have a plan to bring engineers from us and them together—a team of the greatest minds and tinkerers. Old grudges aside, better to light a candle than to curse the darkness, isn’t that right?” —Doctor Xian"
+shi_vertibirds: "Vertibirds At Dawn"
+shi_vertibirds_desc: "The sky once again compels us. Vertibird schematics line our collection, but Navarro is rumoured to have more that could accelerate our progress in air technology. Our brightest can move quickly once Navarro is ours to claim these schematics, and our brightest engineers can piece them together in no time. If only the Dragon could see us now."
+shi_brotherhood_armor_advice: "An Armoured Fist, An Armoured Stance"
+shi_brotherhood_armor_advice_desc: "Power Armour has been at every corner of our lives, but never has it been ours. A cache of armour was found within the Navarro Territories. Our researchers are thrilled to pick it apart and optimise the suits for our needs. And our fighters? They’re dreaming of what martial arts techniques can be translated with the suit."
+shi_open_lo_pan_temple: "Training In Martial Arts"
+shi_open_lo_pan_temple_desc: "A bell tolls in the distance, announcing each new hour... \n\n Warriors sets their sights on nurturing the Shi to be the strongest they can; kings of kings. A tradition to train and pass these values is the path to strength."
+shi_debate_over_social_heierarchy: "Lower The Walls Of Steel"
+shi_debate_over_social_heierarchy_desc: "Feudalism was a product of honouring the traditions and customs of our ancestors. But this has enabled figures to lurk and watch from the shadows. This is no order of strength. It is of cowards who cannot defend their positions themselves. Let us write a new chapter."
+
+#####################################################
 ################### Akigahai Branch #################
 #####################################################
 
