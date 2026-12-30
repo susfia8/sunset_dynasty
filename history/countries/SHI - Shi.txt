@@ -228,8 +228,8 @@ create_equipment_variant = {
 
 set_party_name = {
 	ideology = people
-	name = SHI_people_party_short
-	long_name = SHI_people_party_long
+	name = SHI_vagrants_party_short
+	long_name = SHI_vagrants_party_long
 }
 
 set_party_name = {
@@ -240,8 +240,8 @@ set_party_name = {
 
 set_party_name = {
 	ideology = elites
-	name = SHI_elites_party_short
-	long_name = SHI_elites_party_long
+	name = SHI_akigahai_party_short
+	long_name = SHI_akigahai_party_long
 }
 
 set_party_name = {

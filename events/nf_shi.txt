@@ -1604,3 +1604,562 @@ country_event = {
 		set_capital = {state = 135}
     }
 }
+
+# Lo Pan and Brotherhood events (from OWB)
+add_namespace = SHI_franbos
+add_namespace = SHI_lo_pan
+
+country_event = {
+	id = SHI_franbos.1 #The Shi Join Our Ranks!
+	title = SHI_franbos.1.t
+	desc = SHI_franbos.1.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.1.a
+		add_political_power = 10
+	}
+}
+
+country_event = {
+	id = SHI_franbos.4 #Personal Desire
+	title = SHI_franbos.4.t
+	desc = SHI_franbos.4.d
+	picture = GFX_event_SHI_steel_palace
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.4.a
+		ai_chance = {
+			base = 0
+		}
+		custom_effect_tooltip = SHI_encourage_peace_tt
+		BOS = {
+			set_country_flag = SHI_bos_peace_flag
+			country_event = SHI_franbos.5
+		}
+	}
+	option = {
+		name = SHI_franbos.4.b
+		ai_chance = {
+			base = 0
+		}
+		custom_effect_tooltip = SHI_encourage_war_tt
+		BOS = {
+			set_country_flag = SHI_bos_war_flag
+			country_event = SHI_franbos.5
+		}
+	}
+	option = {
+		name = SHI_franbos.4.c
+		ai_chance = {
+			base = 100
+		}
+		custom_effect_tooltip = SHI_let_bos_choose_tt
+		BOS = {
+			country_event = SHI_franbos.5
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.5 #Elder Francis Seeks Clarification On NCR Policy!
+	title = SHI_franbos.5.t
+	desc = SHI_franbos.5.d
+	picture = GFX_event_SHI_steel_palace
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.5.a
+		ai_chance = {
+			base = 1
+			modifier = {
+				has_country_flag = SHI_bos_war_flag
+				factor = 0
+			}
+		}
+		SHI = {
+			complete_national_focus = shi_steel_ncr_peace
+		}
+	}
+	option = {
+		name = SHI_franbos.5.b
+		ai_chance = {
+			base = 1
+			modifier = {
+				has_country_flag = SHI_bos_peace_flag
+				factor = 0
+			}
+		}
+		SHI = {
+			complete_national_focus = shi_steel_ncr_war
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.13 #Support From The Shi (BOS)
+	title = SHI_franbos.13.t
+	desc = SHI_franbos.13.d
+	picture = GFX_event_BOS_desert_patrol
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.13.a
+		add_manpower = 500
+	}
+}
+
+country_event = {
+	id = SHI_franbos.15 #Sorting Them Out
+	title = SHI_franbos.15.t
+	desc = SHI_franbos.15.d
+	picture = GFX_event_ncr_jail
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.15.a
+		add_political_power = -10
+	}
+}
+
+country_event = {
+	id = SHI_franbos.16 #A Good Run
+	title = SHI_franbos.16.t
+	desc = SHI_franbos.16.d
+	picture = GFX_event_SHI_city_2
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.16.a
+		add_political_power = -10
+	}
+}
+
+country_event = {
+	id = SHI_franbos.17 #Reconfiguring The Forges
+	title = SHI_franbos.17.t
+	desc = SHI_franbos.17.d
+	picture = GFX_event_BOS_underground_construction
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.17.a
+		add_ideas = scraprefinement
+		add_ideas = bossimpledesigns
+	}
+	option = {
+		name = SHI_franbos.17.b
+		add_ideas = superioralloys
+		add_ideas = bosoldworldfocuses
+	}
+}
+
+country_event = {
+	id = SHI_franbos.18 #Taking Turns
+	title = SHI_franbos.18.t
+	desc = SHI_franbos.18.d
+	picture = GFX_event_SHI_bos_bunker
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.18.a
+		SHI_Knight_Gou = {
+			add_defense = 1
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.19 #Forcing The Issue
+	title = SHI_franbos.19.t
+	desc = SHI_franbos.19.d
+	picture = GFX_event_SHI_city_1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.19.a
+		add_stability = 0.02
+	}
+	option = {
+		name = SHI_franbos.19.b
+		add_stability = -0.05
+		capital_scope = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+			}
+		}
+	}
+}
+
+country_event = {
+	id = SHI_franbos.20 #Unemployed
+	title = SHI_franbos.20.t
+	desc = SHI_franbos.20.d
+	picture = GFX_event_SHI_city_1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.20.a
+		add_manpower = -1
+	}
+}
+
+country_event = {
+	id = SHI_franbos.21 #Full Circle
+	title = SHI_franbos.21.t
+	desc = SHI_franbos.21.d
+	picture = GFX_event_BOS_underground_construction
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_franbos.21.a
+		add_political_power = 150
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.2 #The Emperor Has No Clothes
+	title = SHI_lo_pan.2.t
+	desc = SHI_lo_pan.2.d
+	picture = GFX_event_SHI_burning_building
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.2.a
+		custom_effect_tooltip = SHI_ken_lee_killed_tt
+		hidden_effect = {
+			retire_character = SHI_ken_lee
+		}
+		swap_ideas = {
+			remove_idea = SHI_the_emperor
+			add_idea = SHI_the_emperor_personal
+		}
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.3 #Facing Fate
+	title = SHI_lo_pan.3.t
+	desc = SHI_lo_pan.3.d
+	picture = GFX_event_SHI_bos_bunker
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.3.a
+		army_experience = 5
+		retire_character = shi_elder_francis
+		retire_character = SHI_liu
+		retire_character = SHI_Knight_Gou
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.4 #The Dragon's Death Cry
+	title = SHI_lo_pan.4.t
+	desc = {
+		text = SHI_lo_pan.4.da
+		trigger = {
+			has_character = SHI_dragon
+		}
+	}
+	desc = {
+		text = SHI_lo_pan.4.db
+		trigger = {
+			NOT = {
+				has_character = SHI_dragon
+			}
+		}
+	}
+	picture = GFX_event_SHI_martial_arts_hall
+
+	is_triggered_only = yes
+
+
+
+	option = {
+		name = SHI_lo_pan.4.a
+		retire_character = SHI_Akigahai
+		retire_character = SHI_dragon
+		hidden_effect = {
+			retire_character = SHI_Norton
+		}
+		add_manpower = -179
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.7 #A Stately Meeting
+	title = SHI_lo_pan.7.t
+	desc = {
+		text = SHI_lo_pan.7.da
+		trigger = {
+			NCR = {
+				has_country_leader = {
+					character = NCR_aaron_kimball
+					ruling_only = yes
+				}
+			}
+		}
+	}
+	desc = {
+		text = SHI_lo_pan.7.db
+		trigger = {
+			NCR = {
+				has_country_leader = {
+					character = NCR_allgood_murphy
+					ruling_only = yes
+				}
+			}
+		}
+	}
+	desc = {
+		text = SHI_lo_pan.7.dc
+		trigger = {
+			NCR = {
+				has_country_leader = {
+					character = NCR_grant_c_hayes
+					ruling_only = yes
+				}
+			}
+		}
+	}
+
+	picture = GFX_event_NCR_congress
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.7.a
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.8 #Assistance From The Shi (MOT)
+	title = SHI_lo_pan.8.t
+	desc = SHI_lo_pan.8.d
+	picture = GFX_event_SHI_assault_event
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.8.a
+		add_manpower = 300
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.9 #Loyalty Or Efficacy?
+	title = SHI_lo_pan.9.t
+	desc = SHI_lo_pan.9.d
+	picture = GFX_event_SHI_assault_event
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.9.a
+		add_stability = 0.05
+		add_political_power = 50
+		add_ideas = SHI_loyal_military_idea
+	}
+	option = {
+		name = SHI_lo_pan.9.b
+		add_stability = -0.05
+		add_political_power = -50
+		add_ideas = SHI_effective_military_idea
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.10 #California Burning
+	title = SHI_lo_pan.10.t
+	desc = SHI_lo_pan.10.d
+	picture = GFX_event_SHI_crane_school
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.10.a
+		ai_chance = {
+			base = 100
+		}
+		complete_national_focus = shi_crane_ally_civil_war
+	}
+	option = {
+		name = SHI_lo_pan.10.b
+		ai_chance = {
+			base = 0
+		}
+		country_event = SHI_lo_pan.11
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.11 #Lo Pan's Ambition
+	title = SHI_lo_pan.11.t
+	desc = SHI_lo_pan.11.d
+	picture = GFX_event_SHI_crane_school
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.11.a
+		complete_national_focus = shi_crane_conquer_california
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.12 #The End Of California
+	title = SHI_lo_pan.12.t
+	desc = SHI_lo_pan.12.d
+	picture = GFX_event_SHI_crane_school
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.12.a
+		complete_national_focus = shi_crane_conquer_california
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.14 #Which Side Are We On?
+	title = SHI_lo_pan.14.t
+	desc = SHI_lo_pan.14.d
+	picture = GFX_event_SHI_crane_school
+
+	is_triggered_only = yes
+
+	option = {
+		trigger = {
+			NCR = {
+				exists = yes
+			}
+		}
+		ai_chance = {
+			base = 100
+		}
+		name = SHI_lo_pan.14.a
+		complete_national_focus = shi_crane_back_moore
+	}
+	option = {
+		trigger = {
+			RDS = {
+				exists = yes
+				NOT = {
+					has_completed_focus = ncr_rpr_only_people
+				}
+			}
+		}
+		name = SHI_lo_pan.14.b
+		complete_national_focus = shi_crane_back_redding
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.15 #Shi Support (NCR/RDS)
+	title = SHI_lo_pan.15.t
+	desc = SHI_lo_pan.15.d
+	picture = GFX_event_SHI_assault_event
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.15.a
+		add_war_support = 0.01
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.16 #Moore Capstone Event
+	title = SHI_lo_pan.16.t
+	desc = SHI_lo_pan.16.d
+	picture = GFX_event_NCR_congress
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.16.a
+
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.17 #Flynn Capstone Event
+	title = SHI_lo_pan.17.t
+	desc = SHI_lo_pan.17.d
+	picture = GFX_event_mnc_fields_1
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.17.a
+
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.19 #And The Winner Is...
+	title = SHI_lo_pan.19.t
+	desc = SHI_lo_pan.19.d
+	picture = GFX_event_radio_new_vegas
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.19.a
+		SHI_cynthia = {
+			add_attack = 1
+		}
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.20 #Trying To Relate
+	title = SHI_lo_pan.20.t
+	desc = SHI_lo_pan.20.d
+	picture = GFX_event_sub_generic_city_2
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.20.a
+		SHI_cynthia = {
+			add_defense = 1
+		}
+	}
+}
+
+country_event = {
+	id = SHI_lo_pan.21 #Monument To Glory
+	title = SHI_lo_pan.21.t
+	desc = SHI_lo_pan.21.d
+	picture = GFX_event_NCR_congress
+
+	is_triggered_only = yes
+
+	option = {
+		name = SHI_lo_pan.21.a
+		add_political_power = 100
+	}
+}
+

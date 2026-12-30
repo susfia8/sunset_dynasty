@@ -1,7 +1,7 @@
 ﻿l_english:
 
-SHI_elites_party_short: "The Dragon School"
-SHI_elites_party_long: "The Dragon School"
+SHI_akigahai_party_short: "The Dragon School"
+SHI_akigahai_party_long: "The Dragon School"
 
 SHI_intellectuals_party_short: "Emperor Loyalists"
 SHI_intellectuals_party_long: "Emperor Loyalists"
@@ -9,8 +9,8 @@ SHI_intellectuals_party_long: "Emperor Loyalists"
 SHI_ruler_party_short: "The Crane School"
 SHI_ruler_party_long: "The Crane Clique"
 
-SHI_people_party_short: "Vagrants"
-SHI_people_party_long: "Vagrants"
+SHI_vagrants_party_short: "Vagrants"
+SHI_vagrants_party_long: "Vagrants"
 
 SHI_united_front_long: "The Crane and Dragon Schools"
 SHI_united_front_short: "The United Schools"

@@ -542,6 +542,401 @@ ideas = {
                 caps_income_modifier = -0.15
             }
         }
+
+        #Lo Pan and Brotherhood ideas (from OWB)
+        SHI_battle_for_streets = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_political_crisis
+            removal_cost = -1
+            modifier = {
+                stability_factor = -0.1
+                conscription = -0.02
+                political_power_gain = -0.2
+                political_power_factor = -0.1
+            }
+        }
+        SHI_battle_for_streets_negot = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_political_crisis
+            removal_cost = -1
+            modifier = {
+                stability_factor = -0.05
+                conscription = -0.01
+                political_power_gain = -0.1
+                political_power_factor = -0.05
+            }
+        }
+        SHI_imperial_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_chinese_pin
+            removal_cost = -1
+            modifier = {
+                political_power_gain = 0.05
+                max_planning = 0.05
+            }
+        }
+        SHI_imperial_idea_2 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_chinese_pin
+            removal_cost = -1
+            modifier = {
+                political_power_gain = 0.1
+                max_planning = 0.1
+                production_factory_max_efficiency_factor = 0.05
+                research_speed_factor = 0.05
+            }
+        }
+        SHI_steel_arts = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = recruitment_power_armor
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.03
+                army_defence_factor = 0.03
+            }
+        }
+        SHI_bos_arrangement_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_bos_flag
+            removal_cost = -1
+            modifier = {
+                political_power_factor = -0.05
+                resistance_target = -0.04
+                compliance_gain = 0.01
+            }
+        }
+        SHI_bos_arrangement_idea_2 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_bos_flag
+            removal_cost = -1
+            modifier = {
+                conscription_factor = -0.05
+                special_forces_cap = 0.05
+                political_power_factor = -0.05
+                resistance_target = -0.08
+                compliance_gain = 0.02
+            }
+        }
+        SHI_ncr_intel_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = MOJ_idea_settlements_raided_ncr
+            removal_cost = -1
+            modifier = {
+                decryption_factor = 0.05
+            }
+            targeted_modifier = {
+                tag = NCR
+                army_intel_factor = 0.25
+                civilian_intel_factor = 0.2
+            }
+        }
+        SHI_new_bos_orders_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = paladin_council
+            removal_cost = -1
+            modifier = {
+                political_power_factor = -0.05
+                compliance_gain = 0.02
+                equipment_capture_factor = 0.05
+            }
+        }
+        SHI_lp_democracy_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = vlt_vault_boy_speech
+            removal_cost = -1
+            modifier = {
+                political_power_factor = -0.05
+                stability_weekly = 0.001
+                consumer_goods_expected_value = -0.025
+            }
+        }
+        SHI_lp_democracy_idea_2 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = vlt_vault_boy_speech
+            removal_cost = -1
+            modifier = {
+                political_power_factor = -0.05
+                stability_weekly = 0.001
+                consumer_goods_expected_value = -0.025
+                industrial_capacity_factory = 0.075
+                production_speed_buildings_factor = 0.075
+            }
+        }
+        SHI_individualism_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = recruitment_cowboy
+            removal_cost = -1
+            modifier = {
+                consumer_goods_expected_value = -0.025
+                caps_expense_modifier = -0.05
+            }
+        }
+        SHI_machismo_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = bobblehead_strength
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.01
+                army_leader_start_attack_level = 1
+            }
+        }
+        SHI_lp_strongman_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = bobblehead_strength
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.05
+                army_attack_factor = 0.025
+                army_defence_factor = 0.025
+            }
+        }
+        SHI_lp_strongman_idea_2 = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = bobblehead_strength
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.05
+                army_attack_factor = 0.05
+                army_defence_factor = 0.05
+                training_time_factor = -0.1
+            }
+        }
+        SHI_banking_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = unique_ncr_piggy_bank
+            removal_cost = -1
+            modifier = {
+                caps_income_modifier = 0.15
+                caps_expense_modifier = -0.1
+            }
+        }
+        SHI_dock_lease_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = generic_build_ships
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_dockyard = 0.1
+                production_speed_dockyard_factor = 0.1
+                experience_gain_navy = 0.03
+            }
+        }
+        SHI_ncr_legitimacy_idea = {
+            picture = shi_calculations
+            allowed = {
+                always = no
+            }
+            cancel = {
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            removal_cost = -1
+            modifier = {
+                compliance_growth = 0.1
+                resistance_target = -0.04
+            }
+        }
+        shi_civil_war_intervention_idea = {
+            picture = shi_calculations
+            allowed = {
+                always = no
+            }
+            cancel = {
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            removal_cost = -1
+            modifier = {
+                send_volunteer_size = 3
+                send_volunteer_divisions_required = -1
+            }
+        }
+        SHI_ncr_spy_agreement = {
+            picture = shi_calculations
+            allowed = {
+                always = no
+            }
+            cancel = {
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            removal_cost = -1
+            modifier = {
+                encryption_factor = 0.15
+                compliance_gain = 0.01
+                resistance_target = -0.03
+            }
+        }
+        SHI_california_armed_camp_idea = {
+            picture = shi_calculations
+            allowed = {
+                always = no
+            }
+            cancel = {
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.05
+                production_speed_arms_factory_factor = 0.2
+                global_building_slots_factor = 0.2
+            }
+        }
+        SHI_unfettered_profit_idea = {
+            picture = shi_calculations
+            allowed = {
+                always = no
+            }
+            cancel = {
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            removal_cost = -1
+            modifier = {
+                caps_income_modifier = 0.25
+                caps_expense_modifier = -0.1
+                industrial_capacity_factory = 0.1
+                production_speed_industrial_complex_factor = 0.1
+            }
+        }
+
+        #Ideas given by the new events (from OWB)
+        SHI_the_emperor_personal = {
+            picture = tnk_sink_biological_research_station
+            removal_cost = -1
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            modifier = {
+                research_speed_factor = 0.15
+                max_planning = 0.10
+                planning_speed = 0.10
+            }
+        }
+        SHI_loyal_military_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = recruitment_army_man
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.05
+                caps_expense_modifier = -0.05
+                army_org_factor = -0.03
+                army_morale_factor = -0.03
+            }
+        }
+        SHI_effective_military_idea = {
+            allowed = {
+                always = no
+            }
+            allowed_civil_war = {
+                always = yes
+            }
+            picture = recruitment_army_man
+            removal_cost = -1
+            modifier = {
+                political_power_factor = -0.05
+                army_org_factor = 0.03
+                army_morale_factor = 0.03
+            }
+        }
     }
 }
 # vim: set ft=pdx ts=2 sw=2 tw=79 :
