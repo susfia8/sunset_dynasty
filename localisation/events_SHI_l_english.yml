@@ -52,3 +52,67 @@ sd_shi.11.a: "Power to the peasants!"
 sd_shi.12.t: "Party Rectification"
 sd_shi.12.d: "It is important to correct our mistakes as we go along with the revolution, if we do not do so we could get outdated and disconnected from the population. Thats is why we must carry out Party Rectification, adressing problems in ideology, bureaucracy, and matter with the public. The Communist Party must stay in line with the people and their concerns."
 sd_shi.12.a: "A step foward"
+
+#Old Events
+
+nf_shi.8.t: "Honor To Us All"
+nf_shi.8.d: "Some peasants claim the Emperor ruled since time immemorial, but the sages know we came on an ancient submarine during the Great War. Abandoned by the Mao Dynasty, we settled in the city of San Francisco, rebuilding what survived the war. \n\nWe built a palace worthy of the Emperor from the submarine's ruins, the heart of Shi-Town. The word of the Emperor would be conveyed to the Shi by the voice of his closest advisor, which for the longest time has been the venerable Ken Lee."
+nf_shi.8.a: "The First Emperor brought knowledge of the sea."
+nf_shi.8.b: "The Emperor's wisdom guided our settlement."
+
+nf_shi.9.t: "The Dragon Wars, the Tiger Battles"
+nf_shi.9.d: "Akigahai was just a young girl when she saw her mentor, The Dragon, crumple before the 'Hero of Navarro'. At the time, they were nothing but an outsider who threw in with Lo Pan, The Dragon's hated rival. But soon they became the one who crushed the bandits from the sea, drove the Hubologists from the city, and granted marvelous technology to the Emperor. The 'Hero' who crushed hers. \n\nLo Pan rose to prominence, becoming the people's new favorite. The Dragon left on a journey of self discovery. In his absense, his disciples dispersed, and the Dragon School almost faded into memory. \n\nBut Akigahai would not let go of that which meant so much to her."
+nf_shi.9.a: "Sorrowful soldiers will achieve victory."
+nf_shi.9.b: "A good horse does not return to eat the grass behind."
+
+nf_shi.10.t: "Open Palm or Closed Fist?"
+nf_shi.10.d: "Lo Pan has guided the Shi for over 30 years now, since his fateful encounter with the Chosen One all those years ago. Under him and the Emperor, the Shi prospered. A close partnership with the NCR brought economic opportunity and mobility. A peasant could seize greatness for himself, if he could but grasp it with the strength of his arms. Such was Lo Pan's philosophy. \n\nBut as the Shi imported wealth from California, so too did it import its woes. Those with the strength and wealth to take power closed the doors behind them, leaving their lessers destitute and aimless. Society gave itself up to consumerism. Shrines to ancestors fell into disarray, and the new years' parade became an excuse for intoxication. Riding a wave of discontent and sorrow, Akigahai's revived Dragon School has vowed to support the people and reinforce their tradition. Nostalgia for a simpler time when The Dragon led a small but honorable people has found a garden."
+nf_shi.10.a: "To get rich is glorious."
+nf_shi.10.b: "A golden nest is not as good as one’s own doghouse."
+
+nf_shi.11.t: "The First Round of Debate"
+nf_shi.11.d: "The Dragon and Lo Pan fought with words and deeds over the future of the Shi. To Lo Pan, the conflict shows the truth — people are submissive to power, and few of them can be influenced by righteousness. And with those words he slashed his katana into a Dragon School acolyte. \n\n 'Not so,' said Dr. Sheng as she roundhouse kicked a foe. 'When the master governs, the people forget he exists. Next best is one who is loved. Then one who is feared. Worst is you, one who is despised.' \n\n 'What victories will we gain through fear? What friends shall we make to keep us safe?' As she slammed another brigand with her bo staff the Doctor cried, 'When we lack the people's faith, we resort to oaths. But when the best lead, the people will cry, we did it all ourselves.' \n\n As the chaos raged, the Emperor's advisor, Ken Lee, watched the battle. Surely the Emperor would find this most interesting.'
+nf_shi.11.a: "The state is strong when the leaders are strong."
+nf_shi.11.b: "The more you give, the wealthier you are."
+nf_shi.11.c: "The Emperor's calculations proceed."
+
+nf_shi.12.t: "The Greatest Gift is Friendship. The Next Greatest Is A Laser Gun."
+nf_shi.12.d: "It appears that the Shi wish to expand the Brotherhood's facility in San Francisco. Although generally we are opposed to working with outsiders with advanced technology, the Shi have a common interest in checking the Republic and we would be fools to say no. Perhaps they will serve us if the worst were to ever happen?"
+nf_shi.12.a: "The Codex will accomodate this, surely."
+
+nf_shi.13.t: "A Humble Request."
+nf_shi.13.d: "An envoy from the Shi has arrived with a request; funding for their endeavours. It surprised many. Seldom few opportunities have arisen where we’d brush paths with the Shi, no less have one of their own approach us. Rumours and stories speak of their technological prowess—a force to be reckoned with had they bothered to step beyond their palace—and of the mystical vines that seemingly cleanse the air. These legacies strike interest in many and fear in others. Perhaps the Shi can make greater friends than foes?"
+nf_shi.13.a: "Fortune favors the generous!"
+
+  #Home From The War
+nf_shi.14.t: "Leading The Homestead"
+nf_shi.14.d: "Once the outcome of the Navarro conflict seeped into the bones of the weary, the Shi raised existential questions. How would they proceed from here? What did they learn? \n\n Akigahai, with The Dragon’s teachings heavy in her heart, suggested they return to tradition. Their older way of life had brought them here to begin with. “These grounds are our home. We fought for them, we bled for them. Outsiders be damned. This victory has proven our singular strength; that which was found under The Dragon.” \n\n Lo Pan took this as an opportunity to reinforce his beliefs once more. Navarro’s fall reignited his passion to expand the Shi’s directions outwards—hand in hand with like minded factions of the Wasteland. “This victory has turned heads. If people do not fear us, they admire us. Let them know our name!” \n\n Ken Lee remained poised, as the Emperor’s advisor he denounced both oppositional forces. “The both of you are getting too ahead of yourselves,” he remarked. “Must I remind you both, had Elder Francais not offered his wisdom to the Emperor, this victory would be nowhere glorious? A soldier who forsakes his leader is but a walking weapon.”"
+nf_shi.14.a: "Lo Pan's conviction was unmatched."
+nf_shi.14.b: "Akigahai stood her ground, unrelenting."
+nf_shi.14.c: "The Emperor remained in everyone's thoughts"
+
+  #Thinking Of The Future
+nf_shi.15.t: "What Lies Ahead"
+nf_shi.15.d: "Ken Lee had a single argument he led the debate with; “So long as the Emperor rules, he will know what to do. All his decisions are in the best interest of the Shi. Always. As such, he should continue to oversee our research operations.” The fact that Ken held out for as long as he did with that point angered Lo Pan \n\n But Lo Pan would continue to argue his case, even if a flurry of fists would be thrice as effective. “But should we let the Emperor make decisions without our say? How is that fair? Why must we follow a man in the shadows, hobbling to ourselves like the outside world doesn’t exist, when we can take that throne and do more?” He rebuked, and his rage-laced arguments riled the people around him. He bathed in smug satisfaction; heads were turning his way, nodding along. \n\n And in the heat of their debate a woman stepped in. Akigahai—one of the last disciples of The Dragon. After The Dragon’s fall, many of his disciples were shunned or had cast themselves away, but Akigahai remained, and she made sure people knew that fact. Like her outstretched hands, her words reached out to the crowd—to the beliefs that were instilled, now lay dormant. “Our honor and future can only be sustained by ourselves. Should we forsake our traditions, then we can no longer call ourselves the Shi.”"
+nf_shi.15.a: "Lo Pan silenced the argument with his fist."
+nf_shi.15.b: "Akigahai swayed the crowd."
+nf_shi.15.c: "The Emperor could not be disputed"
+
+  #Lower The Walls of Steel
+nf_shi.16.t: "Even Merchants Have Merit"
+nf_shi.16.d: "Under a canopy of sprawling vines that thrummed with absorbed radiation, the air was cleaner. Rows of debates would acquaint the trio as rivals, if not fond enemies. Another topic of debate arose, that of the Shi’s hierarchical society \n\n Lo Pan wanted nothing more to do with emperors or kings. Ken Lee, by rare feat, agreed with Lo Pan, but to himself he pondered what adjustments could be made to the preexisting system that would satisfy his vision. Akigahai opposed them, proposing that their hierarchical society kept everyone safe and productive. Ken Lee wondered if the Brotherhood’s influences had caught up with Akigahai. Lo pan was convinced that they had. \n\n But instead of violent words and shouting, their debate was calm—a product of the jaded and strange familiarity built among the three. They spoke over mahjong and bitter tea, and when it was over, a silent resolution loomed over them."
+nf_shi.16.a: "Lo Pan's won both the game and the debate."
+nf_shi.16.b: "Akigahai left the table with a smile."
+nf_shi.16.c: "Ken remained prominent and the last to leave."
+
+  #The Legalist Debate
+nf_shi.18.t: "Conscious Be Damned"
+nf_shi.18.d: "The influx of legalism debates baffled Lo Pan. Not that constructing law around moral belief was confounding, but now? When they had greater things to work for upon the horizon? Lo Pan figured his rule on the streets would set minds straight, but it seemed one fallen Dragon was not enough. \n\n Ken Lee, who had been seen frequenting the Brotherhood outposts in San Francisco, was fascinated by the idea of constructing a special set of laws—honorable and just—for the Shi to follow. Eerily, the laws he proposes were similar to that of the Brotherhood codex, though they were sensible and, by acclaim, Emperor-approved. \n\n Akigahai shared equal interest in officializing a set of moral laws for the Shi. She vowed to uphold honor and goodness in every aspect of her laws. That of which transitioned their old cultural traditions to better fit the new world. Her words struck the right tune to those who had missed the way things used to be and to others who were looking for comfortable change."
+nf_shi.18.a: "The strong rule. End of story."
+nf_shi.18.b: "Humanity is built upon morals from our origins."
+nf_shi.18.c: "Trust in the Emperor."
+
+
+nf_shi.17.t: "Falling Star"
+nf_shi.17.d: "What to do with the powerhouse that neighboured the Shi was finally brought up to the pedestal. The Shi had briefly brushed with the NCR before, but the topic of ‘dealing’ with them, whatever that entailed was up for debate, rose to popularity in tea-time chatter with a side of ‘friend-or-foe?’ osmanthus jelly. But over the years of debates, trivials, and triumphs, the Shi people had but one person in mind who could lead the Shi through their dilemma. \n\n Would it be Lo Pan? The king of the streets and the orchestrator of the Dragon’s fall? He had been waiting for a chance to secure his position as the true leader of the Shi. \n\n Or Akigahai? Rumour had it that she planned to challenge Lo Pan in singular combat. For The Dragon, for the Shi. \n\n Perhaps it would be Ken Lee? He had many ideas and had promised many things. Beside him was both the Emperor and the Brotherhood in San Francisco, after all."
+nf_shi.17.a: "And then, after one final debate, came the answer."
