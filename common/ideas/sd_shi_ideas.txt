@@ -79,7 +79,6 @@ ideas = {
         modifier = {
             monthly_population = -0.2
             local_resources_factor = -0.2
-            stability_weekly = -0.02
             production_factory_start_efficiency_factor = -0.2
         }
     }
@@ -96,7 +95,6 @@ ideas = {
         modifier = {
             surrender_limit = -0.4
             political_power_factor = -0.2
-            war_support_weekly = -0.02
             justify_war_goal_time = 0.4
         }
     }

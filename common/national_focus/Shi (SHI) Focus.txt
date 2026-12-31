@@ -3359,6 +3359,12 @@ focus = {
 			completion_reward = {
 				custom_effect_tooltip = san_francisco_works.tt
 				163 = {
+					add_extra_state_shared_building_slots = 5
+					add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
 					add_to_variable = { central_government_resources = 0.5 }
 				}
 		}
@@ -3375,6 +3381,12 @@ focus = {
 			completion_reward = {
 				custom_effect_tooltip = san_francisco_works.tt
 				163 = {
+					add_extra_state_shared_building_slots = 5
+					add_building_construction = {
+					type = arms_factory
+					level = 5
+					instant_build = yes
+				}
 					add_to_variable = { central_government_bs = 2 }
 				}
 		}
@@ -3995,7 +4007,8 @@ focus = {
 		y = 1
 			prerequisite = { focus = SHI_this_is_the_final_struggle }
 			available = {
-			NCR = { all_core_land_owned_by_prev_sphere = yes } 
+			owns_state = 253
+			controls_state = 253
 			has_completed_focus = SHI_serve_the_people 
 			has_completed_focus = SHI_san_francisco_adress
 			has_completed_focus = SHI_self_sufficiency

@@ -1,4 +1,4 @@
-version="1.16.9"
+version="1.5"
 tags={
 	"Events"
 	"Gameplay"
@@ -10,5 +10,5 @@ dependencies={
 	"Old World Blues"
 }
 name="OWB - Sunset Dynasty"
-supported_version="1.17.4.1"
+supported_version="1.20.2.1"
 remote_file_id="3671104271"
