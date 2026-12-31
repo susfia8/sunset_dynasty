@@ -5,6 +5,7 @@
 
 country_event = {
 	id = nf_shi.1
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.1.t
 	desc = nf_shi.1.d
 
@@ -28,6 +29,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.2
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.2.t
 	desc = nf_shi.2.d
 
@@ -98,6 +100,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.3
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.3.t
 	desc = nf_shi.3.d
 
@@ -118,6 +121,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.4
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.4.t
 	desc = nf_shi.4.d
 
@@ -136,6 +140,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.5
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.5.t
 	desc = nf_shi.5.d
 
@@ -148,6 +153,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.6
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.6.t
 	desc = {
 		trigger = {
@@ -193,6 +199,7 @@ country_event = {
 
 country_event = {
 	id = nf_shi.7
+	picture = GFX_event_SHI_shitown
 	title = nf_shi.7.t
 	desc = nf_shi.7.d
 

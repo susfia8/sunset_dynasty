@@ -132,7 +132,6 @@ set_popularities = {
 
 recruit_character = SHI_Akigahai
 recruit_character = SHI_lo_pan
-recruit_character = shi_elder_francis
 recruit_character = SHI_dragon
 promote_character = SHI_Akigahai
 recruit_character = SHI_Norton
@@ -142,6 +141,7 @@ recruit_character = SHI_Knight_Gou
 recruit_character = SHI_Xu_Luqi
 recruit_character = SHI_Hung_Wei_Lo
 recruit_character = SHI_emperor
+recruit_character = shi_elder_francis
 recruit_character = SHI_MAO
 recruit_character = SHI_technocratic_council
 recruit_character = SHI_lee
