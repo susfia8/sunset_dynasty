@@ -2274,7 +2274,10 @@ focus_tree = {
 		relative_position_id = SHI_meritocratic_governance
 		x = 1
 		y = 1
-		available = { NCR = { all_core_land_owned_by_prev_sphere = yes } }
+		available = { 
+			owns_state = 253
+			controls_state = 253 
+		}
 			prerequisite = {focus = SHI_meritocratic_governance}
 			prerequisite = {focus = SHI_imperial_bureaucracy}
 			completion_reward = {
@@ -2378,7 +2381,10 @@ focus_tree = {
 		x = 0
 		y = 2
 		allow_branch = {
-			has_country_flag = akigahai_rule
+			has_country_flag = akigahai_rule1
+		}
+		available = {
+			has_completed_focus = SHI_all_under_heaven
 		}
 			completion_reward = {
 

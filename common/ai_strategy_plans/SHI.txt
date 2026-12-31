@@ -1,0 +1,123 @@
+SHI_historical = {
+	name = "Shi's Historical Plan"
+	desc = "The Shi Support the NCR"
+
+	enable = {
+		original_tag = SHI
+		SHI_has_ai_behavior_ncr = yes
+	}
+	abort = {}
+
+	ai_national_focuses = {
+		shi_origin
+		shi_chosen_one
+		shi_dream_of_the_bear_chamber
+		shi_schools_debate
+		shi_thinking_of_future
+		shi_lessons_war
+		shi_legalist_debate
+		shi_debate_over_social_heierarchy
+		shi_resolve_power_struggle
+		#Lo Pan
+		shi_crane_victory
+		#Run to join NCR
+		shi_crane_palace_coup
+		shi_crane_kill_dragon
+		shi_crane_kill_brotherhood
+		shi_crane_show_force
+		shi_crane_democracy
+		shi_crane_join_ncr
+		#If crisis, then decide quick
+		shi_crane_ncr_crisis
+		shi_crane_ally_civil_war
+		shi_crane_back_moore
+		shi_crane_moore_blank_cheque
+		shi_crane_moore_monitoring
+		shi_crane_soldier_exchange
+		shi_crane_air_exchange
+		shi_crane_moore_victory
+		#Get sophisticated air
+		shi_navarro_farms
+		shi_vertibirds
+	}
+}
+
+SHI_akigahai = {
+	name = "Shi's Akigahai Plan"
+	desc = "The Shi Girlboss with Akigahai"
+
+	enable = {
+		original_tag = SHI
+		SHI_has_ai_behavior_independent = yes
+	}
+	abort = {}
+
+	ai_national_focuses = {
+		shi_origin
+		shi_chosen_one
+		shi_dream_of_the_bear_chamber
+		shi_schools_debate
+		shi_thinking_of_future
+		shi_lessons_war
+		shi_legalist_debate
+		shi_debate_over_social_heierarchy
+		shi_resolve_power_struggle
+		#Akigahai
+		SHI_dragon_ascends
+		SHI_mandate_of_tradition
+		SHI_dragon_school_reborn
+		SHI_dragons_inner_circle
+		SHI_rituals_of_allegiance
+		SHI_purge_the_opposition
+		SHI_storm_the_steel_palace
+		SHI_the_shi_state_supreme
+		SHI_new_code_of_laws
+		#Get sophisticated air
+		shi_navarro_farms
+		shi_vertibirds
+	}
+}
+
+SHI_francis = {
+	name = "Shi's BoS Plan"
+	desc = "The Shi Support the BoS"
+
+	enable = {
+		original_tag = SHI
+		SHI_has_ai_behavior_bos = yes
+	}
+	abort = {}
+
+	ai_national_focuses = {
+		shi_origin
+		shi_chosen_one
+		shi_dream_of_the_bear_chamber
+		shi_schools_debate
+		shi_thinking_of_future
+		shi_lessons_war
+		shi_legalist_debate
+		shi_debate_over_social_heierarchy
+		shi_resolve_power_struggle
+		#Emperor, then Brotherhood
+		SHI_triumph_of_intellectualism
+		SHI_invite_the_brotherhood
+		shi_steel_victory
+		#Become BoS
+		shi_steel_kill_aki
+		shi_steel_kill_lo_pan
+		shi_steel_streets
+		shi_steel_imperial_system
+		shi_steel_loyalty_oath
+		shi_steel_imperial_exam
+		shi_steel_understanding
+		shi_steel_hierarchy
+		shi_steel_martial_arts
+		shi_steel_bosification
+		shi_steel_approach_ncr
+		shi_steel_support_lost_hills
+		shi_steel_bos_bridges
+		#Get sophisticated air
+		shi_navarro_farms
+		shi_vertibirds
+	}
+}
