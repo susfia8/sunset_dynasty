@@ -46,14 +46,14 @@ stability_from_var = {
 
 shi_san_fran_municipality = {
 	icon = GFX_idea_SHI_cpc_seal
-	enable = { controller = SHI }
+	enable = { is_controlled_by = SHI }
 
 	local_resources_factor = san_fran_resources
 }
 
 shi_san_fran_central_government = {
 	icon = GFX_idea_steel_palace
-	enable = { controller = SHI }
+	enable = { is_controlled_by = SHI }
 
 	local_resources = central_government_resources
 	local_building_slots = central_government_bs
@@ -76,7 +76,6 @@ shi_communist_economy = {
 	icon = GFX_idea_SHI_cpc_econ
 
 	stability_factor = communist_econ_stability
-	recruitable_population_factor = communist_econ_recruitable_pop
 	political_power_gain = communist_econ_political_power_gain
 	research_speed_factor = communist_econ_research_speed
 	surrender_limit = communist_econ_surrender_limit
@@ -93,7 +92,7 @@ shi_communist_economy = {
 
 shi_north_cali_province = {
 	icon = GFX_idea_SHI_cpc_seal
-	enable = { controller = SHI }
+	enable = { is_controlled_by = SHI }
 
 	local_resources_factor = north_cali_resources
 }

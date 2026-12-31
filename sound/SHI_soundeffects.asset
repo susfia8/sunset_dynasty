@@ -15,3 +15,10 @@ sound = {
 	file = "events/Gong_Sound_Effect_4.wav"
 	always_load = yes
 }
+
+category = {
+	name = "Effects"
+	soundeffects = {
+		SHI_Big_Gong
+	}
+}
